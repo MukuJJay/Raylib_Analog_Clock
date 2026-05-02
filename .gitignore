@@ -1,0 +1,8 @@
+# Build artifacts
+game
+*.o
+*.exe
+
+# IDE folders
+.idea/
+.vscode/
